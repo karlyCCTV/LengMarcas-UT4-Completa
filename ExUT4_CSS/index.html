@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen Práctico CSS — Museo RetroByte</title>
+  <link rel="icon" href="img/logo_museo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="museo.css">
+</head>
+<body>
+
+  <div class="envoltorio">
+    
+    <!-- Barra lateral fija a la izquierda (Sidebar) -->
+    <aside class="barra-lateral">
+      <div class="marca-museo">
+        <img src="img/logo_museo.svg" alt="Logo RetroByte" class="logo-circular">
+        <strong>RETROBYTE</strong>
+        <span>Museo Informático</span>
+      </div>
+
+      <nav class="menu-vertical">
+        <a href="#piezas">Exposición</a>
+        <div class="acordeon-hover">
+          <a href="#piezas" class="enlace-desplegar">Épocas ▸</a>
+          <div class="panel-lateral">
+            <a href="#piezas">Años 70: Mainframes</a>
+            <a href="#piezas">Años 80: Microordenadores</a>
+            <a href="#piezas">Años 90: Primeras Webs</a>
+          </div>
+        </div>
+        <a href="#visitas">Visitas y Tarifas</a>
+      </nav>
+
+      <div class="pie-lateral">
+        Pamplona &bull; 2026-27
+      </div>
+    </aside>
+
+    <!-- Contenido principal a la derecha -->
+    <main class="zona-contenido">
+      <header class="cabecera-seccion">
+        <h1>Historia de la Computación</h1>
+        <aside class="nota-flotante">
+          <strong>Horario especial:</strong> Visitas guiadas todos los sábados a las 11:00 h.
+        </aside>
+        <p class="entradilla">
+          Recorre cuatro décadas de evolución tecnológica a través de equipos originales restaurados, 
+          desde las primeras terminales de fósforo verde hasta los ordenadores personales domésticos 
+          que transformaron la forma en que trabajamos, aprendemos y nos comunicamos hoy en día.
+        </p>
+      </header>
+
+      <!-- Sección Flexbox mixto -->
+      <section id="piezas" class="bloque-expo">
+        <h2>Piezas Destacadas de la Colección</h2>
+        <div class="lista-piezas">
+          
+          <article class="ficha-pieza">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='180'%3E%3Crect width='240' height='180' fill='%2327272a'/%3E%3Crect x='30' y='25' width='180' height='110' rx='8' fill='%2310b981' opacity='0.2' stroke='%2310b981' stroke-width='3'/%3E%3Ctext x='120' y='86' font-family='monospace' font-size='18' font-weight='bold' fill='%2310b981' text-anchor='middle'%3EAltair 8800 (1975)%3C/text%3E%3C/svg%3E" alt="Altair 8800" class="foto-pieza">
+            <div class="datos-pieza">
+              <span class="sello-año">1975</span>
+              <h3>Altair 8800</h3>
+              <p>Considerado la chispa que inició la revolución del microordenador personal mediante interruptores frontales.</p>
+              <ul>
+                <li>Procesador Intel 8080 a 2 MHz</li>
+                <li>Memoria base de 256 bytes</li>
+              </ul>
+              <button class="accion-ficha">Ver ficha técnica</button>
+            </div>
+          </article>
+
+          <article class="ficha-pieza">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='180'%3E%3Crect width='240' height='180' fill='%2327272a'/%3E%3Crect x='30' y='25' width='180' height='110' rx='8' fill='%23f59e0b' opacity='0.2' stroke='%23f59e0b' stroke-width='3'/%3E%3Ctext x='120' y='86' font-family='monospace' font-size='18' font-weight='bold' fill='%23f59e0b' text-anchor='middle'%3EZX Spectrum (1982)%3C/text%3E%3C/svg%3E" alt="ZX Spectrum" class="foto-pieza">
+            <div class="datos-pieza">
+              <span class="sello-año">1982</span>
+              <h3>Sinclair ZX Spectrum</h3>
+              <p>Popularizó la programación doméstica en Europa gracias a su teclado de goma y salida de televisión en color.</p>
+              <ul>
+                <li>Intérprete Sinclair BASIC integrado</li>
+                <li>Carga de programas mediante casete</li>
+              </ul>
+              <button class="accion-ficha">Ver ficha técnica</button>
+            </div>
+          </article>
+
+          <article class="ficha-pieza restauracion">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='180'%3E%3Crect width='240' height='180' fill='%2327272a'/%3E%3Crect x='30' y='25' width='180' height='110' rx='8' fill='%23a1a1aa' opacity='0.2' stroke='%23a1a1aa' stroke-width='3'/%3E%3Ctext x='120' y='86' font-family='monospace' font-size='18' font-weight='bold' fill='%23e4e4e7' text-anchor='middle'%3ENeXTcube (1990)%3C/text%3E%3C/svg%3E" alt="NeXTcube" class="foto-pieza">
+            <div class="datos-pieza">
+              <span class="sello-año">1990</span>
+              <h3>Estación NeXTcube</h3>
+              <p>Equipo sobre el cual Tim Berners-Lee diseñó el primer servidor y navegador de la World Wide Web.</p>
+              <ul>
+                <li>Sistema operativo NeXTSTEP</li>
+                <li>Carcasa cúbica de magnesio</li>
+              </ul>
+              <button class="accion-ficha bloqueada">En restauración</button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Sección CSS Grid asimétrico (2fr 1fr) -->
+      <section id="visitas">
+        <h2>Información al Visitante</h2>
+        <div class="rejilla-visitas">
+          
+          <div>
+            <h3>Tarifas y Horarios</h3>
+            <table>
+              <caption>Entrada gratuita todos los viernes por la tarde</caption>
+              <tr>
+                <th>Modalidad</th>
+                <th>Días</th>
+                <th>Precio</th>
+              </tr>
+              <tr>
+                <td>General</td>
+                <td>Martes a Domingo</td>
+                <td><span class="precio-viejo">8 €</span> <strong>5 €</strong></td>
+              </tr>
+              <tr>
+                <td>Estudiantes</td>
+                <td>Martes a Domingo</td>
+                <td><strong>Gratis</strong></td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="condiciones-sala">
+            <h3>Normas de Conservación</h3>
+            <p>
+              Por motivos de preservación histórica, está prohibido tocar los teclados originales 
+              expuestos fuera de la zona interactiva. No se permite acceder con bebidas ni utilizar 
+              flash fotográfico cerca de los monitores CRT antiguos. Los grupos escolares deberán 
+              reservar visita guiada con al menos 7 días de antelación.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,292 @@
+/* ==========================================================================
+   ESTILOS ESTÉTICOS BASE (NO MODIFICAR ESTA SECCIÓN)
+   ========================================================================== */
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #e7e5e4;
+  color: #1c1917;
+  margin: 0;
+  padding-left: 240px;
+}
+
+.barra-lateral {
+  width: 240px;
+  height: 100%;
+  background-color: #18181b;
+  color: #f4f4f5;
+  padding: 28px 20px;
+  border-right: 4px solid #f59e0b;
+}
+
+.marca-museo {
+  text-align: center;
+  border-bottom: 1px solid #3f3f46;
+  padding-bottom: 20px;
+}
+
+.logo-circular {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid #f59e0b;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+.marca-museo strong {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #f59e0b;
+}
+
+.marca-museo span {
+  font-size: 12px;
+  color: #a1a1aa;
+}
+
+.menu-vertical {
+  font-family: Arial, sans-serif;
+}
+
+.menu-vertical a {
+  display: block;
+  color: #e4e4e7;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-left: 3px solid transparent;
+  font-size: 14px;
+}
+
+.menu-vertical a:hover {
+  background-color: #27272a;
+  border-left-color: #f59e0b;
+}
+
+.panel-lateral {
+  min-width: 210px;
+  background-color: #27272a;
+  border: 1px solid #f59e0b;
+  box-shadow: 6px 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.panel-lateral a:hover {
+  background-color: #f59e0b;
+  color: #18181b;
+}
+
+.pie-lateral {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #71717a;
+  text-align: center;
+  border-top: 1px solid #3f3f46;
+  padding-top: 14px;
+}
+
+.zona-contenido {
+  max-width: 920px;
+  margin: 28px auto;
+  background-color: #fafaf9;
+  padding: 32px;
+  border: 1px solid #d6d3d1;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.cabecera-seccion {
+  border-bottom: 2px solid #18181b;
+  padding-bottom: 16px;
+  margin-bottom: 28px;
+  overflow: hidden;
+}
+
+h1 {
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0 0 10px 0;
+}
+
+.nota-flotante {
+  background-color: #fef3c7;
+  border: 1px solid #f59e0b;
+  padding: 10px 14px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+  width: 210px;
+}
+
+.entradilla {
+  text-align: justify;
+  line-height: 1.65;
+  color: #44403c;
+  margin: 0;
+}
+
+h2 {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #f59e0b;
+  padding-bottom: 6px;
+  margin-bottom: 18px;
+}
+
+.bloque-expo {
+  margin-bottom: 36px;
+}
+
+.ficha-pieza {
+  background-color: #ffffff;
+  border: 1px solid #d6d3d1;
+  border-left: 5px solid #18181b;
+  padding: 16px;
+}
+
+.foto-pieza {
+  width: 210px;
+  height: 150px;
+  object-fit: cover;
+  border: 2px solid #27272a;
+}
+
+.sello-año {
+  background-color: #18181b;
+  color: #f59e0b;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 3px 10px;
+}
+
+.datos-pieza h3 { margin: 0 0 8px 0; font-size: 20px; }
+.datos-pieza p { font-size: 14px; line-height: 1.5; margin: 0 0 8px 0; }
+.datos-pieza ul { padding-left: 20px; font-size: 13px; margin: 0 0 12px 0; }
+
+.accion-ficha {
+  font-family: Arial, sans-serif;
+  background-color: transparent;
+  color: #18181b;
+  border: 2px solid #18181b;
+  padding: 6px 14px;
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.bloqueada {
+  border-color: #78716c;
+  color: #78716c;
+  cursor: not-allowed;
+}
+
+table { width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; }
+caption { caption-side: bottom; font-size: 12px; color: #57534e; padding-top: 8px; }
+th { background-color: #18181b; color: #f59e0b; padding: 9px; border: 1px solid #d6d3d1; text-align: left; }
+td { padding: 9px; border: 1px solid #d6d3d1; }
+.precio-viejo { text-decoration: line-through; color: #78716c; }
+
+.condiciones-sala {
+  height: 155px;
+  overflow: auto;
+  background-color: #f5f5f4;
+  border: 2px dotted #78716c;
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* ==========================================================================
+   COMPLETA LOS SIGUIENTES 9 REQUISITOS
+   ========================================================================== */
+
+/* 1.  */
+* {
+  box-sizing: border-box;
+  padding: 0;
+}
+/* 2.  */
+.barra-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+/* 3.  */
+  display: flex; 
+  align-content: space-between;
+  flex-wrap: wrap;
+}
+/* 4.  */
+.acordeon-hover {
+  position: relative;
+}
+.panel-lateral {
+  position: absolute;
+  display: none;
+  z-index: 2;
+}
+.acordeon-hover:hover .panel-lateral {
+  display: inline-block;
+  top: 0;
+  left: 100%;
+}
+
+/* 5.  */
+.nota-flotante {
+  float: right;
+  margin-left: 16px;
+}
+/* 6.  */
+.lista-piezas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+.ficha-pieza {
+  vertical-align: middle;
+  display: flex;
+  gap: 20px;
+}
+.datos-pieza {
+  position: relative;
+  text-align: justify;
+}
+/* 7.  */
+.sello-año {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+/* 8.  */
+.restauracion {
+  opacity: 0.5;
+}
+/* 9.  */
+.rejilla-visitas {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    padding-left: 0;
+    margin-left: 0;
+  }
+  
+  .barra-lateral {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+  .ficha-pieza {
+    grid-template-columns: 1fr;
+  }
+  .rejilla-visitas {
+    grid-template-columns: 1fr;
+  }
+}

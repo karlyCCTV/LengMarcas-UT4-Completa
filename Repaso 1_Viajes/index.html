@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta Norte | Guía de Viajes y Naturaleza</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="inicio">
+
+  <!-- CABECERA CON FLEXBOX Y DROPDOWN -->
+  <header class="cabecera">
+    <div class="logo">RUTA <span>NORTE</span></div>
+
+    <nav class="menu">
+      <a href="#rutas">Rutas</a>
+
+      <!-- MENÚ DESPLEGABLE (DROPDOWN) -->
+      <div class="dropdown">
+        <button class="dropbtn">Destinos &#9662;</button>
+        <div class="dropdown-content">
+          <a href="#rutas">Pirineo Navarro</a>
+          <a href="#rutas">Costa Cantábrica</a>
+          <a href="#rutas">Picos de Europa</a>
+        </div>
+      </div>
+
+      <a href="#info">Consejos</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- TEXTO INTRODUCTORIO -->
+    <section class="bloque-intro">
+      <h1>Explora los paisajes del norte</h1>
+      <p class="intro">
+        Viajar por la cornisa cantábrica y los valles pirenaicos permite descubrir bosques atlánticos, acantilados escarpados y arquitectura tradicional en piedra. Prepara tu mochila y selecciona una de nuestras rutas recomendadas para esta temporada.
+      </p>
+    </section>
+
+    <!-- REJILLA DE RUTAS CON CSS GRID, IMÁGENES Y OPACITY -->
+    <section id="rutas" class="rejilla-rutas">
+
+      <article class="tarjeta destacada">
+        <span class="badge">Ruta Estrella</span>
+        <img class="foto-ruta" src="img/irati.jpg" alt="Hayedo otoñal en la Selva de Irati">
+        <div class="tarjeta-cuerpo">
+          <h2>Selva de Irati</h2>
+          <p>Uno de los hayedos-abetales más extensos y mejor conservados de Europa, ideal para recorrer en otoño.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img class="foto-ruta" src="img/zumaia.jpg" alt="Acantilados de flysch en Zumaia">
+        <div class="tarjeta-cuerpo">
+          <h2>Acantilados de Zumaia</h2>
+          <p>Formaciones geológicas únicas frente al mar Cantábrico.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img class="foto-ruta" src="img/covadonga.jpg" alt="Lagos de Covadonga en los Picos de Europa">
+        <div class="tarjeta-cuerpo">
+          <h2>Lagos de Covadonga</h2>
+          <p>Senderos de alta montaña rodeados de cumbres calizas.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img class="foto-ruta" src="img/baztan.jpg" alt="Caseríos tradicionales en el Valle de Baztán">
+        <div class="tarjeta-cuerpo">
+          <h2>Valle de Baztán</h2>
+          <p>Caseríos señoriales, prados verdes y cascadas ocultas.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img class="foto-ruta" src="img/vidio.jpg" alt="Faro de Cabo Vidio sobre los acantilados">
+        <div class="tarjeta-cuerpo">
+          <h2>Faro de Cabo Vidio</h2>
+          <p>Mirador natural sobre los acantilados de la costa asturiana.</p>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- BLOQUE INFERIOR: LISTAS Y OVERFLOW -->
+    <section id="info" class="panel-info">
+      <div class="caja">
+        <h3>Equipo Recomendado</h3>
+        <ul class="lista-equipo">
+          <li>Calzado impermeable de montaña</li>
+          <li>Chubasquero o cortavientos ligero</li>
+          <li>Mapa offline y batería externa</li>
+          <li>Cantimplora reutilizable de 1,5 L</li>
+        </ul>
+      </div>
+
+      <div class="caja">
+        <h3>Avisos Meteorológicos (Scroll)</h3>
+        <div class="caja-avisos">
+          <p><strong>Aviso 1:</strong> Posibilidad de niebla matinal en cotas superiores a 1.200 metros.</p>
+          <p><strong>Aviso 2:</strong> Sendero SL-NA 60A habilitado tras tareas de mantenimiento.</p>
+          <p><strong>Aviso 3:</strong> Se recomienda reservar aparcamiento con antelación los fines de semana.</p>
+          <p><strong>Aviso 4:</strong> Precaución por suelo húmedo en zonas sombrías del bosque.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    &copy; 2026 Ruta Norte &mdash; Práctica Global de CSS
+  </footer>
+
+  <!-- BOTÓN FIJO -->
+  <a href="#inicio" class="btn-arriba">&uarr; Subir</a>
+
+</body>
+</html>
