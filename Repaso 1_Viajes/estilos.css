@@ -1,0 +1,269 @@
+/* 1. Base, contenedores y bloques de introducción */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  line-height:1.6;
+  background-color: #f1f5f9;
+  color: #1e293b
+}
+.intro {
+  text-align: justify;
+}
+.intro::first-letter {
+  font-size: 2em;
+  font-weight: bold;
+  color: #0284c7;
+}
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 16px 28px;
+}
+.menu {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-content {
+  display: none;
+  position: absolute; top: 100%; 
+  left: 0; background-color: #ffffff;
+  min-width: 170px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  z-index: 50;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.rejilla-rutas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.tarjeta.destacada {
+  position: relative;
+  grid-column: span 2;
+}
+.tarjeta.destacada .badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+}
+.foto-ruta {
+   width: 100%;
+   height: 180px;
+   object-fit: cover;
+   display: block;
+   opacity: 0.78;
+}
+.tarjeta:hover .foto-ruta {
+  opacity: 1;
+}
+.panel-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.lista-equipo {
+  list-style-type: square;
+  list-style-position: inside;
+}
+.caja-avisos {
+  height: 110px;
+  overflow: auto;
+}
+.btn-arriba {
+  position: fixed;
+  bottom: 20px; 
+  right: 20px;
+  z-index: 100;
+  opacity: 0.85;
+}
+
+.btn-arriba:hover {
+  opacity: 1;
+}
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 20px;
+}
+
+.bloque-intro {
+  background-color: #ffffff;
+  padding: 22px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.bloque-intro h1 {
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.intro:first-letter {
+  line-height: 1;
+}
+
+/* 2. Detalles de cabecera, logo, botones y colores del dropdown */
+.cabecera {
+  border-bottom: 4px solid #0284c7;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.menu > a,
+.dropbtn {
+  background: none;
+  border: none;
+  color: #f8fafc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.menu > a:hover,
+.dropdown:hover .dropbtn {
+  background-color: #0284c7;
+}
+
+.dropdown-content a {
+  padding: 11px 16px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.dropdown-content a:hover {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+/* 3. Ajustes en la rejilla, tarjetas, badge e imagen */
+.rejilla-rutas {
+  margin-bottom: 24px;
+}
+
+.tarjeta {
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.tarjeta.destacada {
+  position: relative;
+  border: 2px solid #0284c7;
+}
+
+.badge {
+  background-color: #d97706;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  border-radius: 999px;
+}
+
+.foto-ruta {
+  height: 185px;
+  transition: opacity 0.3s ease, transform 0.35s ease;
+}
+
+.tarjeta:hover .foto-ruta {
+  transform: scale(1.03);
+}
+
+.tarjeta-cuerpo {
+  padding: 16px;
+}
+
+.tarjeta-cuerpo h2 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.tarjeta-cuerpo p {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+/* 4. Cajas inferiores, avisos, footer y estilo píldora en botón fijo */
+.panel-info {
+  margin-top: 0;
+}
+
+.caja {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.caja h3 {
+  color: #0284c7;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.lista-equipo {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 0.92rem;
+}
+
+.lista-equipo li {
+  margin-bottom: 6px;
+}
+
+.caja-avisos {
+  background-color: transparent;
+  padding: 0 6px 0 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 0.9rem;
+}
+
+.caja-avisos p {
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.pie {
+  text-align: center;
+  padding: 18px;
+  background-color: #0f172a;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.btn-arriba {
+  background-color: #0284c7;
+  padding: 10px 16px;
+  border-radius: 999px;
+  transition: opacity 0.25s ease;
+}
